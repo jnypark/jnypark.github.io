@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 
 Welcome to my research profile!
 
-I am a Ph.D. candidate in CILab at KAIST, advised by Prof. Changick Kim. Previously, I was a research intern at Microsoft Research Asia.
+I am a Ph.D. candidate at KAIST under Changick Kim. Previously, I was a research intern at Microsoft Research Asia.
 
 My current research focuses on reliable multimodal agents for complex digital workflows. Building on my background in efficient vision and video understanding, I develop verifiable environments and benchmarks for multimodal agents that create and edit real-world documents in applications such as Microsoft Word.
 
