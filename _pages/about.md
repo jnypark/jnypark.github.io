@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  <a href='https://drive.google.com/file/d/1R5RbsbR6yWM4uX8YqAfPzvLb-Ly7de7r/view?usp=drive_link'>CV</a> · <a href='https://scholar.google.com/citations?user=vCsw_bwAAAAJ'>Google Scholar</a> · <a href='https://www.linkedin.com/in/jnypark'>LinkedIn</a>
+  <a href='https://scholar.google.com/citations?user=vCsw_bwAAAAJ'>Google Scholar</a> · <a href='https://www.linkedin.com/in/jnypark'>LinkedIn</a>
 
 profile:
   align: right
